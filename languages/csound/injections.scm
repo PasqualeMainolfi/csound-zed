@@ -11,6 +11,11 @@
     (#set! injection.language "toml")
     (#set! injection.combined))
 
+((csmeta_block
+    [(raw_script) (generic_closing_tag)] @injection.content)
+    (#set! injection.language "toml")
+    (#set! injection.combined))
+
 ; ((cabbage_block
 ;     [(raw_script) (generic_closing_tag) (string)] @injection.content)
 ;     (#set! injection.language "json"))

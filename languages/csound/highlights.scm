@@ -90,12 +90,6 @@
     (continue_statement)
 ] @keyword
 
-; Generic fallback. In Zed the LAST matching pattern wins, so this rule must stay
-; before the specific ones (typed opcode names, types, struct members, macros).
-; The grammar's queries/highlights.scm puts it last instead, because the Csound
-; LSPs keep the FIRST capture: do not copy that file here as is.
-(identifier) @variable
-
 (struct_definition
   struct_name: (identifier) @type)
 
@@ -138,6 +132,8 @@
     (tag_html_end)
     (tag_cstest_start)
     (tag_cstest_end)
+    (tag_csmeta_start)
+    (tag_csmeta_end)
 ] @tag.emphasis
 
 [
@@ -220,3 +216,8 @@
     (typed_opcode_name
         name: (_) @function
         type: (_) @type))
+
+; Generic fallback: keep it last. The LSPs keep the first capture of a node
+; (pattern order), so earlier, more specific rules (typed opcode names, types,
+; struct names, members) must not be shadowed by it.
+(identifier) @variable

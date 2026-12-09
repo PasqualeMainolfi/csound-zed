@@ -3,6 +3,7 @@
 (score_block) @fold
 (cabbage_block) @fold
 (cstest_block) @fold
+(csmeta_block) @fold
 
 (instrument_definition) @fold
 (udo_definition_legacy) @fold
