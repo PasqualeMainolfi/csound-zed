@@ -134,7 +134,10 @@
     (tag_cstest_end)
     (tag_csmeta_start)
     (tag_csmeta_end)
+    (tag_csmeta_comment_start)
 ] @tag.emphasis
+
+(csmeta_block_comment "*/" @tag.emphasis)
 
 [
     "="

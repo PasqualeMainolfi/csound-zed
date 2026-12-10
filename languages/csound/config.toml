@@ -1,6 +1,6 @@
 name = "Csound"
 grammar = "csound"
-path_suffixes = ["csd", "orc", "sco", "udo"]
+path_suffixes = ["csd", "orc", "sco", "udo", "inc", "instr"]
 line_comments = ["; ", "//"]
 block_comment = ["/*", "*/"]
 autoclose_before = ";:.,=}])>"
