@@ -1,6 +1,6 @@
 id = "csound"
 name = "Csound Zed Support"
-version = "1.4.9"
+version = "1.4.10"
 schema_version = 1
 authors = ["Pasquale Mainolfi <mnlpql@gmail.com>"]
 description = "tree-sitter-csound grammar"
@@ -9,7 +9,7 @@ repository = "https://github.com/PasqualeMainolfi/csound-zed"
 
 [grammars.csound]
 repository = "https://github.com/PasqualeMainolfi/tree-sitter-csound"
-rev = "54d319fa779cbb6dd0eb6bbc6c41f8cdda6a32ed"
+rev = "fb2ccc2f056b42108369ea0f87a03ed7180f394b"
 
 [language_servers.csound-lsp]
 name = "Csound"
